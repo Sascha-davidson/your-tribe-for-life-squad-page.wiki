@@ -14,4 +14,4 @@ Tijdens het maken heb ik moeten nadenken hoe ik de header aan de onderkant wil h
 
 Ik heb het ontwerp en redenering besproken met [Tom](https://github.com/tom-2810) zodat hij ook weet wat ik ga doen in het bouwen van de website.
 
-<img width="1184" alt="Screenshot 2023-09-21 at 10 30 35" src="https://github.com/tom-2810/your-tribe-for-life-squad-page/assets/112861160/2551c23c-2be9-424f-a525-9083f9d56f8b">
+<img width="1184" alt="auto layout figma uitbrijding" src="https://github.com/Sascha-davidson/your-tribe-for-life-squad-page/assets/112861160/3f1a28d8-8038-49d1-8610-40378d8ed133">
