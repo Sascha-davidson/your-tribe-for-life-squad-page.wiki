@@ -14,7 +14,8 @@ npm run slicemachine
 
 ## Data-model
 
-<img width="1184" alt="Screenshot 2023-09-21 at 10 30 35" src="https://github.com/tom-2810/your-tribe-for-life-squad-page/assets/112861614/dae87978-6f37-4231-afe3-fbe6f64364c6">
+
+<img width="1184" alt="headless cms flow" src="https://github.com/Sascha-davidson/your-tribe-for-life-squad-page/assets/112861160/40556015-2f25-4bae-b385-c67241d273f2">
 
 <br><br>
 IK (Sascha) heb in een teams call met Tom aan dit project zitten werken/bespreken. Tom heeft het data model gemaakt, ik zelf begrijp dit model nog niet helemaal. Tom heeft het proberen uit te legen en ik volg wat er gebeur, maar ik heb moeite om een data model te begrijpen. Zit is iets waar ik me nog meer in moet verdiepen. Ik fint wel dit ontwerp duidelijker te begrijpen dan de schetsen en tekeningen van de docenten, i don't know why.
