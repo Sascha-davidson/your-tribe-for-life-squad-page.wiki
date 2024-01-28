@@ -2,8 +2,8 @@
 
 ## 🔃 Development Life Cycle
 
-[🔍 Analyse](/analyse)  
-[🎨 Ontwerp](/ontwerp)  
-[🏗️ Bouw](/bouw)  
-[🌍 Integratie](/integratie)  
-[🧪 Test](/test)  
+[🔍 Analyse](./analyse)  
+[🎨 Ontwerp](./ontwerp)  
+[🏗️ Bouw](./bouw)  
+[🌍 Integratie](./integratie)  
+[🧪 Test](./test)  
